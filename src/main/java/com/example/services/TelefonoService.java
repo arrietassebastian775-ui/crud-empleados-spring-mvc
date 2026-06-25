@@ -7,7 +7,8 @@ import com.example.entities.Telefono;
 
 public interface TelefonoService {
  
-	List<Telefono> getAllTelefonos();
+	Object deleteByEmpleado = null;
+    List<Telefono> getAllTelefonos();
 	Telefono saveTelefono(Telefono telefono);
 	boolean existsByEmpleado(Empleado empleado);
 	void deleteByEmpleado(Empleado empleado);
